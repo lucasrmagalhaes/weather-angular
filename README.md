@@ -36,6 +36,16 @@ ng g c pages/home --type page
 ng g c pages/bookmarks --type page
 ```
 
+***Configurando a chave da API:***
+
+Crie a sua chave em [OpenWeather - Keys](https://home.openweathermap.org/api_keys) e informe no campo `apiKey` dos arquivos abaixo. O campo vem vazio e, sem a chave, a previsão não é carregada. Não faça commit da sua chave.
+```
+src/environments/environment.ts
+```
+```
+src/environments/environment.prod.ts
+```
+
 ***Iniciando o Projeto:***
 ```
 ng s
